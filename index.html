@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HUC CORPORATE LTD - Combined Office Administrative Services | Professional Business Support UK</title>
+    <meta name="description" content="HUC CORPORATE LTD provides professional combined office administrative services including reception, billing, record keeping, personnel services, and comprehensive business support across the UK.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #2C3E50 0%, #34495E 100%);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 30px rgba(0,0,0,0.1);
+        }
+
+        header {
+            background: linear-gradient(135deg, #2C3E50 0%, #34495E 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            letter-spacing: 2px;
+        }
+
+        .tagline {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            margin-bottom: 0.5rem;
+        }
+
+        .company-info {
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        nav {
+            background: #34495E;
+            padding: 1rem 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav li {
+            margin: 0 1.5rem;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #3498DB;
+        }
+
+        .section {
+            padding: 3rem 2rem;
+        }
+
+        .section:nth-child(even) {
+            background: #f8f9fa;
+        }
+
+        h2 {
+            font-size: 2.2rem;
+            margin-bottom: 1rem;
+            text-align: center;
+            color: #2C3E50;
+        }
+
+        h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #34495E;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 4rem 2rem;
+            background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(52, 73, 94, 0.8)), url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="%23ffffff" opacity="0.1"/><circle cx="75" cy="75" r="1" fill="%23ffffff" opacity="0.1"/><circle cx="50" cy="10" r="0.5" fill="%23ffffff" opacity="0.05"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: #3498DB;
+            color: white;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        .cta-button:hover {
+            background: #2980B9;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+            border-left: 4px solid #3498DB;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-card h4 {
+            color: #2C3E50;
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .package-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .package-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .package-header {
+            background: linear-gradient(135deg, #3498DB, #2980B9);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .package-price {
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+        }
+
+        .package-body {
+            padding: 2rem;
+        }
+
+        .package-features {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .package-features li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #ecf0f1;
+        }
+
+        .package-features li:before {
+            content: "✓";
+            color: #27AE60;
+            font-weight: bold;
+            margin-right: 0.5rem;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .contact-info {
+            background: #34495E;
+            color: white;
+            padding: 2rem;
+            border-radius: 10px;
+        }
+
+        .contact-info h4 {
+            margin-bottom: 1rem;
+        }
+
+        .contact-item {
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            background: #2C3E50;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .section {
+                padding: 2rem 1rem;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav li {
+                margin: 0.5rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">HUC CORPORATE LTD</div>
+            <div class="tagline">Professional Combined Office Administrative Services</div>
+            <div class="company-info">Company No: 16744804 | SIC Code: 82110 | Incorporated: 26 September 2025</div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#packages">Packages</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <section id="home" class="hero">
+            <h1>Streamline Your Business Operations</h1>
+            <p>Professional administrative services that free you to focus on what matters most - growing your business</p>
+            <a href="#contact" class="cta-button">Get Your Free Consultation</a>
+        </section>
+
+        <section id="services" class="section">
+            <h2>Our Administrative Services</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h4>📞 Reception Services</h4>
+                    <p>Professional call handling, message taking, appointment scheduling, and visitor management to ensure your business never misses an opportunity.</p>
+                </div>
+                <div class="service-card">
+                    <h4>📊 Financial Administration</h4>
+                    <p>Comprehensive billing services, accounts receivable management, invoice processing, and financial record keeping to maintain your cash flow.</p>
+                </div>
+                <div class="service-card">
+                    <h4>📋 Record Management</h4>
+                    <p>Efficient data entry, document filing, database management, and record keeping systems to organize your business information securely.</p>
+                </div>
+                <div class="service-card">
+                    <h4>👥 Personnel Administration</h4>
+                    <p>HR support services including payroll administration, employee records management, recruitment assistance, and personnel documentation.</p>
+                </div>
+                <div class="service-card">
+                    <h4>✉️ Mail & Correspondence</h4>
+                    <p>Complete mail handling, correspondence management, document preparation, and communication coordination for seamless business operations.</p>
+                </div>
+                <div class="service-card">
+                    <h4>📅 Office Management</h4>
+                    <p>Calendar management, meeting coordination, travel arrangements, and general office administration to keep your business running smoothly.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="packages" class="section">
+            <h2>Service Packages & Pricing</h2>
+            <div class="pricing-grid">
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Essential Package</h3>
+                        <div class="package-price">£450</div>
+                        <p>Per month (20 hours)</p>
+                    </div>
+                    <div class="package-body">
+                        <ul class="package-features">
+                            <li>Phone answering service</li>
+                            <li>Basic email management</li>
+                            <li>Appointment scheduling</li>
+                            <li>Simple data entry tasks</li>
+                            <li>Monthly reporting</li>
+                            <li>Email support included</li>
+                        </ul>
+                        <a href="#contact" class="cta-button">Choose Essential</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Professional Package</h3>
+                        <div class="package-price">£850</div>
+                        <p>Per month (40 hours)</p>
+                    </div>
+                    <div class="package-body">
+                        <ul class="package-features">
+                            <li>Complete reception services</li>
+                            <li>Invoice and billing management</li>
+                            <li>Comprehensive record keeping</li>
+                            <li>Personnel administration support</li>
+                            <li>Mail and correspondence handling</li>
+                            <li>Calendar and meeting management</li>
+                            <li>Weekly progress reports</li>
+                            <li>Priority phone support</li>
+                        </ul>
+                        <a href="#contact" class="cta-button">Choose Professional</a>
+                    </div>
+                </div>
+
+                <div class="package-card">
+                    <div class="package-header">
+                        <h3>Corporate Package</h3>
+                        <div class="package-price">£1,500</div>
+                        <p>Per month (80 hours)</p>
+                    </div>
+                    <div class="package-body">
+                        <ul class="package-features">
+                            <li>Full office administrative management</li>
+                            <li>Advanced financial administration</li>
+                            <li>Complete HR and payroll support</li>
+                            <li>Document management systems</li>
+                            <li>Project coordination assistance</li>
+                            <li>Custom reporting and analytics</li>
+                            <li>Dedicated account manager</li>
+                            <li>24/7 support availability</li>
+                        </ul>
+                        <a href="#contact" class="cta-button">Choose Corporate</a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 3rem; text-align: center; background: #ecf0f1; padding: 2rem; border-radius: 10px;">
+                <h3>Flexible Hourly Services</h3>
+                <p><strong>Hourly Rate: £25/hour</strong> | <strong>Minimum 2 hours per booking</strong></p>
+                <p>Perfect for one-off projects, temporary coverage, or businesses with variable administrative needs.</p>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <h2>About HUC CORPORATE LTD</h2>
+            <div class="about-content">
+                <div>
+                    <h3>Your Administrative Partner</h3>
+                    <p>HUC CORPORATE LTD is a newly established UK company specializing in combined office administrative service activities under SIC code 82110. We provide comprehensive administrative support that allows businesses to focus on their core operations while we handle the essential day-to-day administrative tasks.</p>
+                    
+                    <p>Our professional team combines years of administrative experience with modern technology to deliver efficient, reliable, and cost-effective solutions for businesses of all sizes across the United Kingdom.</p>
+
+                    <h3>Why Choose HUC CORPORATE?</h3>
+                    <ul style="margin-top: 1rem;">
+                        <li>✓ Newly incorporated with fresh, innovative approaches</li>
+                        <li>✓ Professional UK-based administrative specialists</li>
+                        <li>✓ Competitive pricing with transparent packages</li>
+                        <li>✓ Flexible services tailored to your needs</li>
+                        <li>✓ No long-term contracts required</li>
+                        <li>✓ Modern technology and secure data handling</li>
+                    </ul>
+                </div>
+                
+                <div class="contact-info">
+                    <h4>Get Started Today</h4>
+                    <div class="contact-item">
+                        <strong>📧 Email:</strong> admin@huccorporate.co.uk
+                    </div>
+                    <div class="contact-item">
+                        <strong>📱 Phone:</strong> +44 20 7946 0970
+                    </div>
+                    <div class="contact-item">
+                        <strong>🏢 Address:</strong> 128 City Road<br>
+                        London, EC1V 2NX
+                    </div>
+                    <div class="contact-item">
+                        <strong>⏰ Hours:</strong> Mon-Fri 8:00-18:00<br>
+                        Saturday 9:00-13:00
+                    </div>
+                    <div class="contact-item">
+                        <strong>🌐 Company Registration:</strong><br>
+                        Companies House No: 16744804
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section" style="text-align: center; background: #2C3E50; color: white;">
+            <h2 style="color: white;">Ready to Streamline Your Operations?</h2>
+            <p style="font-size: 1.2rem; margin-bottom: 2rem;">Contact us today for a free consultation and discover how our administrative services can transform your business efficiency.</p>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin: 2rem 0;">
+                <div>
+                    <h4>💬 Free Assessment</h4>
+                    <p>30-minute consultation to evaluate your administrative needs and recommend the best solutions.</p>
+                </div>
+                <div>
+                    <h4>⚡ Quick Setup</h4>
+                    <p>Get started within 48 hours of package confirmation with seamless service integration.</p>
+                </div>
+                <div>
+                    <h4>💯 Quality Guarantee</h4>
+                    <p>Professional service standards with complete satisfaction guarantee or your money back.</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 3rem;">
+                <a href="mailto:admin@huccorporate.co.uk?subject=Administrative%20Services%20Inquiry&body=Hello%2C%0A%0AI%27m%20interested%20in%20your%20administrative%20services.%20Please%20contact%20me%20to%20discuss%20my%20business%20needs.%0A%0ACompany%20Name%3A%0AContact%20Person%3A%0APhone%20Number%3A%0AServices%20Needed%3A%0A%0AThank%20you%21" class="cta-button" style="margin-right: 1rem;">Email Us Now</a>
+                <a href="tel:+442079460970" class="cta-button" style="background: #27AE60;">Call Today</a>
+            </div>
+        </section>
+
+        <footer>
+            <p>&copy; 2025 HUC CORPORATE LTD. All rights reserved. | Company Registration: 16744804 | SIC Code: 82110 - Combined Office Administrative Service Activities</p>
+            <p style="margin-top: 0.5rem; opacity: 0.8;">Registered Office: 128 City Road, London, EC1V 2NX, United Kingdom</p>
+        </footer>
+    </div>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.service-card, .package-card').forEach(card => {
+            card.style.opacity = '0';
+            card.style.transform = 'translateY(30px)';
+            card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(card);
+        });
+    </script>
+</body>
+</html>
